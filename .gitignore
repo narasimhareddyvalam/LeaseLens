@@ -11,3 +11,6 @@ lib/javafx-sdk-21.0.10/
 
 # OS files
 .DS_Store
+
+# API keys (copy .env.example to .env)
+.env
