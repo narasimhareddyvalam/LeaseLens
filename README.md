@@ -9,6 +9,8 @@ Built with Java and JavaFX by team StackAttack, [Sreeja Pulaparty](https://githu
 and Narasimha Reddy Valam, as the final project for INFO 6205, Program Structures and Algorithms.
 Every data structure in the app is written from scratch; none come from `java.util`.
 
+**Report:** [docs/LeaseLens-Final-Report.pdf](docs/LeaseLens-Final-Report.pdf), our full project report (23 pages).
+
 ## Why we built it
 
 Apartment hunting is messy: ten browser tabs, a notes app and a spreadsheet nobody wants to fill
@@ -76,6 +78,7 @@ its own ADT interface (`BagInterface`, `StackInterface`, `QueueInterface`, `Dequ
 ## Project structure
 
 ```
+docs/LeaseLens-Final-Report.pdf   the full project report
 src/com/leaselens/
 ├── app/              Main (entry point) and ApartmentManager (add, edit, undo/redo, API enrichment)
 ├── api/              one service per API, plus ApiConfig (reads the keys from .env)
